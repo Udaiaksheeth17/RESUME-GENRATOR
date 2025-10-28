@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+google.generativeai
+pdfminer.six
+jinja2
+python-multipart
